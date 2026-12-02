@@ -102,7 +102,7 @@ const arrow = `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h13M13 
 const check = `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></svg>`;
 
 
-function demoRibbon(){return `<div class="demo-ribbon"><span>Projeto demonstrativo</span><b>Marca fictícia</b><a href="/#projetos">← Voltar à vitrine BGTech</a></div>`}
+function demoRibbon(){return `<div class="demo-ribbon"><span>Projeto demonstrativo</span><b>Marca fictícia</b><a href="/modelos/">← Voltar à vitrine BGTech</a></div>`}
 function demoDialog(){return ''}
 function siteHeader(site) {
   return `<header class="site-header"><a class="client-brand" href="#inicio"><span>${site.mark}</span><strong>${site.brand}</strong></a><nav aria-label="Navegação do modelo"><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav><button class="mini-cta" data-demo-action>${site.primary}</button></header>`;
@@ -121,7 +121,7 @@ function contact(site, title = 'Vamos conversar sobre o que você precisa?') {
 }
 
 function demoFooter(site) {
-  return `<footer class="site-footer"><div class="client-brand"><span>${site.mark}</span><strong>${site.brand}</strong></div><p>Conteúdo e marca criados exclusivamente para esta demonstração.</p><a href="/#projetos">Projeto demonstrativo da BGTech Consulting ${arrow}</a></footer>`;
+  return `<footer class="site-footer"><div class="client-brand"><span>${site.mark}</span><strong>${site.brand}</strong></div><p>Conteúdo e marca criados exclusivamente para esta demonstração.</p><a href="/modelos/">Projeto demonstrativo da BGTech Consulting ${arrow}</a></footer>`;
 }
 
 function dental(site) {

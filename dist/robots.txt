@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://bgtechconsulting.com.br/sitemap.xml
